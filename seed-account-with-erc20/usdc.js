@@ -29,8 +29,8 @@ let accounts;
 web3.eth.getAccounts().then((ganacheAccounts) => {
   accounts = ganacheAccounts;
 
-  // 500 tokens
-  const numbTokensToMint = (500 * Math.pow(10, ud)).toString();
+  // 50 tokens
+  const numbTokensToMint = (50 * Math.pow(10, ud)).toString();
 
   return underlyingContract.methods.transfer(accounts[0], numbTokensToMint).send({ 
     from: cTokenMainnetAddress,
